@@ -11,11 +11,11 @@ I maintain a personal blog on which  I share my projects on various topics, incl
 ---
 ## 👷 Check out what I'm currently working on
 
-- [albanpetit/makerstorage](https://github.com/albanpetit/makerstorage) - Open-source inventory manager for makerspaces &amp; fablabs, built for electronic components. Website: makerstorage.io · Hosted app: app.makerstorage.io (6 days ago)
+- [albanpetit/homelab](https://github.com/albanpetit/homelab) - DIY 10-inch homelab rack inspired by Jeff Geerling: 20x20 aluminium extrusion frame, laser-cut panels and 3D printed parts. FreeCAD sources with STL, STEP and DXF exports. (1 day ago)
+- [albanpetit/makerstorage](https://github.com/albanpetit/makerstorage) - Open-source inventory manager for makerspaces &amp; fablabs, built for electronic components. Website: makerstorage.io · Hosted app: app.makerstorage.io (1 week ago)
 - [Makerspace-Amiens/doc.makerspace-amiens.fr](https://github.com/Makerspace-Amiens/doc.makerspace-amiens.fr) - Site de Documentation du MakerSpace d&#39;UniLaSalle Amiens (1 week ago)
 - [Makerspace-Amiens/kicad-library](https://github.com/Makerspace-Amiens/kicad-library) -  (1 week ago)
 - [albanpetit/albanpetit.com](https://github.com/albanpetit/albanpetit.com) - Here is the repository for my personal website where I share my projects on various topics, including electronics, web development, and a lot of things related to the Maker world,  some tutorials, experiences, and information are also available. (2 weeks ago)
-- [Makerspace-Amiens-2026-27/Microcontroller2627-Groupe25](https://github.com/Makerspace-Amiens-2026-27/Microcontroller2627-Groupe25) -  (2 weeks ago)
 
 
 
@@ -31,14 +31,14 @@ I maintain a personal blog on which  I share my projects on various topics, incl
 
 ## 🔭 Latest releases I've contributed to
 
-- [albanpetit/makerstorage](https://github.com/albanpetit/makerstorage) ([v0.13.1](https://github.com/albanpetit/makerstorage/releases/tag/v0.13.1), 6 days ago) - Open-source inventory manager for makerspaces &amp; fablabs, built for electronic components. Website: makerstorage.io · Hosted app: app.makerstorage.io
+- [albanpetit/makerstorage](https://github.com/albanpetit/makerstorage) ([v0.13.1](https://github.com/albanpetit/makerstorage/releases/tag/v0.13.1), 1 week ago) - Open-source inventory manager for makerspaces &amp; fablabs, built for electronic components. Website: makerstorage.io · Hosted app: app.makerstorage.io
 
 
 
 ## 🔨 My recent Pull Requests
 
-- [Fix CI: bump Ruby 3.4.13, Brakeman, selenium-webdriver, net-ssh](https://github.com/albanpetit/makerstorage/pull/173) on [albanpetit/makerstorage](https://github.com/albanpetit/makerstorage) (6 days ago)
-- [Fix Mouser order import 404](https://github.com/albanpetit/makerstorage/pull/172) on [albanpetit/makerstorage](https://github.com/albanpetit/makerstorage) (6 days ago)
+- [Fix CI: bump Ruby 3.4.13, Brakeman, selenium-webdriver, net-ssh](https://github.com/albanpetit/makerstorage/pull/173) on [albanpetit/makerstorage](https://github.com/albanpetit/makerstorage) (1 week ago)
+- [Fix Mouser order import 404](https://github.com/albanpetit/makerstorage/pull/172) on [albanpetit/makerstorage](https://github.com/albanpetit/makerstorage) (1 week ago)
 - [feat(workshop/microcontroleur): animate the UART, I2C, SPI and CAN buses](https://github.com/Makerspace-Amiens/doc.makerspace-amiens.fr/pull/32) on [Makerspace-Amiens/doc.makerspace-amiens.fr](https://github.com/Makerspace-Amiens/doc.makerspace-amiens.fr) (1 week ago)
 - [Audit v6: scanner camera leak, oxlint errors, frontend, MCP sweep and coverage tests](https://github.com/albanpetit/makerstorage/pull/161) on [albanpetit/makerstorage](https://github.com/albanpetit/makerstorage) (2 weeks ago)
 - [Audit v6: one CSV import at a time, queued imports kept](https://github.com/albanpetit/makerstorage/pull/160) on [albanpetit/makerstorage](https://github.com/albanpetit/makerstorage) (2 weeks ago)
@@ -47,8 +47,8 @@ I maintain a personal blog on which  I share my projects on various topics, incl
 
 ## ⭐ Recent Stars
 
-- [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD) - Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler. (2 days ago)
-- [maam00/fujikit](https://github.com/maam00/fujikit) - Unofficial, open-source Swift SDK, macOS CLI, and wire protocol spec for Fujifilm X-series cameras (USB C1-C7 slots, BLE backup, Wi-Fi import, in-camera RAW conversion). Not affiliated with FUJIFILM. (5 days ago)
+- [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD) - Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler. (3 days ago)
+- [maam00/fujikit](https://github.com/maam00/fujikit) - Unofficial, open-source Swift SDK, macOS CLI, and wire protocol spec for Fujifilm X-series cameras (USB C1-C7 slots, BLE backup, Wi-Fi import, in-camera RAW conversion). Not affiliated with FUJIFILM. (6 days ago)
 - [Niko1221/Strata](https://github.com/Niko1221/Strata) - Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware. (1 month ago)
 - [Cimos/kicad-druid](https://github.com/Cimos/kicad-druid) - KiCad custom design rules (.kicad_dru) matching JLCPCB and PCBWay manufacturing capabilities (1 month ago)
 - [LuwuDynamics/xgoduck_hardware](https://github.com/LuwuDynamics/xgoduck_hardware) - Build your own robot duck. XGO-Duck is a 3D-printable biped powered by Arduino UNO Q and 15 servos, adapted from Pollen Robotics&#39; Microduck. Includes mechanical models, PCB designs, a BOM, and an assembly guide. Build it, explore its motion, and make it your own. (1 month ago)
