@@ -11,9 +11,9 @@ I maintain a personal blog on which  I share my projects on various topics, incl
 ---
 ## 👷 Check out what I'm currently working on
 
-- [albanpetit/albanpetit.com](https://github.com/albanpetit/albanpetit.com) - Here is the repository for my personal website where I share my projects on various topics, including electronics, web development, and a lot of things related to the Maker world,  some tutorials, experiences, and information are also available. (1 day ago)
-- [albanpetit/makerstorage](https://github.com/albanpetit/makerstorage) - Open-source inventory manager for makerspaces &amp; fablabs, built for electronic components. Website: makerstorage.io · Hosted app: app.makerstorage.io (2 days ago)
-- [albanpetit/homelab](https://github.com/albanpetit/homelab) - DIY 10-inch homelab rack inspired by Jeff Geerling: 20x20 aluminium extrusion frame, laser-cut panels and 3D printed parts. FreeCAD sources with STL, STEP and DXF exports. (3 days ago)
+- [albanpetit/makerstorage](https://github.com/albanpetit/makerstorage) - Open-source inventory manager for makerspaces &amp; fablabs, built for electronic components. Website: makerstorage.io · Hosted app: app.makerstorage.io (today)
+- [albanpetit/albanpetit.com](https://github.com/albanpetit/albanpetit.com) - Here is the repository for my personal website where I share my projects on various topics, including electronics, web development, and a lot of things related to the Maker world,  some tutorials, experiences, and information are also available. (2 days ago)
+- [albanpetit/homelab](https://github.com/albanpetit/homelab) - DIY 10-inch homelab rack inspired by Jeff Geerling: 20x20 aluminium extrusion frame, laser-cut panels and 3D printed parts. FreeCAD sources with STL, STEP and DXF exports. (4 days ago)
 - [Makerspace-Amiens/doc.makerspace-amiens.fr](https://github.com/Makerspace-Amiens/doc.makerspace-amiens.fr) - Site de Documentation du MakerSpace d&#39;UniLaSalle Amiens (2 weeks ago)
 - [Makerspace-Amiens/kicad-library](https://github.com/Makerspace-Amiens/kicad-library) -  (2 weeks ago)
 
@@ -31,23 +31,23 @@ I maintain a personal blog on which  I share my projects on various topics, incl
 
 ## 🔭 Latest releases I've contributed to
 
-- [albanpetit/makerstorage](https://github.com/albanpetit/makerstorage) ([v0.15.0](https://github.com/albanpetit/makerstorage/releases/tag/v0.15.0), 2 days ago) - Open-source inventory manager for makerspaces &amp; fablabs, built for electronic components. Website: makerstorage.io · Hosted app: app.makerstorage.io
+- [albanpetit/makerstorage](https://github.com/albanpetit/makerstorage) ([v0.16.1](https://github.com/albanpetit/makerstorage/releases/tag/v0.16.1), today) - Open-source inventory manager for makerspaces &amp; fablabs, built for electronic components. Website: makerstorage.io · Hosted app: app.makerstorage.io
 
 
 
 ## 🔨 My recent Pull Requests
 
-- [content(rack-10inch-headless-node): add Mini Rack part 4, running the node headless](https://github.com/albanpetit/albanpetit.com/pull/37) on [albanpetit/albanpetit.com](https://github.com/albanpetit/albanpetit.com) (1 day ago)
-- [content(rack-10inch-mini-itx): present the modular bay for a PCIe card or drives](https://github.com/albanpetit/albanpetit.com/pull/36) on [albanpetit/albanpetit.com](https://github.com/albanpetit/albanpetit.com) (1 day ago)
-- [content(rack-10inch-mini-itx): add Mini Rack part 3, a 2U Mini-ITX mount](https://github.com/albanpetit/albanpetit.com/pull/35) on [albanpetit/albanpetit.com](https://github.com/albanpetit/albanpetit.com) (2 days ago)
-- [feat: UX batch (partial receipts, undo, supplier fetch, LCSC import, columns…)](https://github.com/albanpetit/makerstorage/pull/208) on [albanpetit/makerstorage](https://github.com/albanpetit/makerstorage) (2 days ago)
-- [feat(orders): add a new bag for every order line whose part has none](https://github.com/albanpetit/makerstorage/pull/207) on [albanpetit/makerstorage](https://github.com/albanpetit/makerstorage) (2 days ago)
+- [refactor(modular-system): read a location&#39;s occupant from what it holds](https://github.com/albanpetit/makerstorage/pull/215) on [albanpetit/makerstorage](https://github.com/albanpetit/makerstorage) (today)
+- [fix(modular-system): keep one component per location on returns, loans and planned receipts](https://github.com/albanpetit/makerstorage/pull/214) on [albanpetit/makerstorage](https://github.com/albanpetit/makerstorage) (today)
+- [fix(storage): stop listing bags a part was moved out of](https://github.com/albanpetit/makerstorage/pull/213) on [albanpetit/makerstorage](https://github.com/albanpetit/makerstorage) (today)
+- [refactor(storage): make modular storage independent of ipns](https://github.com/albanpetit/makerstorage/pull/212) on [albanpetit/makerstorage](https://github.com/albanpetit/makerstorage) (today)
+- [fix(parts): let admins delete a part along with its history](https://github.com/albanpetit/makerstorage/pull/211) on [albanpetit/makerstorage](https://github.com/albanpetit/makerstorage) (1 day ago)
 
 
 
 ## ⭐ Recent Stars
 
-- [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD) - Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler. (5 days ago)
+- [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD) - Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler. (6 days ago)
 - [maam00/fujikit](https://github.com/maam00/fujikit) - Unofficial, open-source Swift SDK, macOS CLI, and wire protocol spec for Fujifilm X-series cameras (USB C1-C7 slots, BLE backup, Wi-Fi import, in-camera RAW conversion). Not affiliated with FUJIFILM. (1 week ago)
 - [Niko1221/Strata](https://github.com/Niko1221/Strata) - Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware. (1 month ago)
 - [Cimos/kicad-druid](https://github.com/Cimos/kicad-druid) - KiCad custom design rules (.kicad_dru) matching JLCPCB and PCBWay manufacturing capabilities (1 month ago)
