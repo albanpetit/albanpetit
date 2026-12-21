@@ -11,11 +11,11 @@ I maintain a personal blog on which  I share my projects on various topics, incl
 ---
 ## 👷 Check out what I'm currently working on
 
-- [Makerspace-Amiens/maquette-cycle-preingenieur](https://github.com/Makerspace-Amiens/maquette-cycle-preingenieur) -  (4 days ago)
-- [albanpetit/homelab](https://github.com/albanpetit/homelab) - DIY 10-inch homelab rack inspired by Jeff Geerling: 20x20 aluminium extrusion frame, laser-cut panels and 3D printed parts. FreeCAD sources with STL, STEP and DXF exports. (5 days ago)
+- [albanpetit/paperflux](https://github.com/albanpetit/paperflux) - Open-hardware desk printer that prints your weekly GitHub stats on a thermal ticket: custom ESP32-C3 board with USB-C PD, PlatformIO firmware, Ruby web renderer, and a FreeCAD enclosure. (today)
+- [Makerspace-Amiens/maquette-cycle-preingenieur](https://github.com/Makerspace-Amiens/maquette-cycle-preingenieur) -  (5 days ago)
+- [albanpetit/homelab](https://github.com/albanpetit/homelab) - DIY 10-inch homelab rack inspired by Jeff Geerling: 20x20 aluminium extrusion frame, laser-cut panels and 3D printed parts. FreeCAD sources with STL, STEP and DXF exports. (6 days ago)
 - [albanpetit/makerstorage](https://github.com/albanpetit/makerstorage) - Open-source inventory manager for makerspaces &amp; fablabs, built for electronic components. Website: makerstorage.io · Hosted app: app.makerstorage.io (1 week ago)
 - [albanpetit/albanpetit.com](https://github.com/albanpetit/albanpetit.com) - Here is the repository for my personal website where I share my projects on various topics, including electronics, web development, and a lot of things related to the Maker world,  some tutorials, experiences, and information are also available. (1 week ago)
-- [Makerspace-Amiens/doc.makerspace-amiens.fr](https://github.com/Makerspace-Amiens/doc.makerspace-amiens.fr) - Site de Documentation du MakerSpace d&#39;UniLaSalle Amiens (3 weeks ago)
 
 
 
@@ -37,11 +37,11 @@ I maintain a personal blog on which  I share my projects on various topics, incl
 
 ## 🔨 My recent Pull Requests
 
+- [ci(web): install cloudflared from its GitHub release](https://github.com/albanpetit/paperflux/pull/3) on [albanpetit/paperflux](https://github.com/albanpetit/paperflux) (today)
+- [build(web): build the image for amd64 as well as arm64](https://github.com/albanpetit/paperflux/pull/2) on [albanpetit/paperflux](https://github.com/albanpetit/paperflux) (today)
 - [refactor(modular-system): read a location&#39;s occupant from what it holds](https://github.com/albanpetit/makerstorage/pull/215) on [albanpetit/makerstorage](https://github.com/albanpetit/makerstorage) (1 week ago)
 - [fix(modular-system): keep one component per location on returns, loans and planned receipts](https://github.com/albanpetit/makerstorage/pull/214) on [albanpetit/makerstorage](https://github.com/albanpetit/makerstorage) (1 week ago)
 - [fix(storage): stop listing bags a part was moved out of](https://github.com/albanpetit/makerstorage/pull/213) on [albanpetit/makerstorage](https://github.com/albanpetit/makerstorage) (1 week ago)
-- [refactor(storage): make modular storage independent of ipns](https://github.com/albanpetit/makerstorage/pull/212) on [albanpetit/makerstorage](https://github.com/albanpetit/makerstorage) (1 week ago)
-- [fix(parts): let admins delete a part along with its history](https://github.com/albanpetit/makerstorage/pull/211) on [albanpetit/makerstorage](https://github.com/albanpetit/makerstorage) (1 week ago)
 
 
 
