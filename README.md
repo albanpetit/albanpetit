@@ -11,10 +11,10 @@ I maintain a personal blog on which  I share my projects on various topics, incl
 ---
 ## 👷 Check out what I'm currently working on
 
-- [albanpetit/albanpetit.com](https://github.com/albanpetit/albanpetit.com) - Here is the repository for my personal website where I share my projects on various topics, including electronics, web development, and a lot of things related to the Maker world,  some tutorials, experiences, and information are also available. (2 days ago)
-- [albanpetit/paperflux](https://github.com/albanpetit/paperflux) - Open-hardware desk printer that prints your weekly GitHub stats on a thermal ticket: custom ESP32-C3 board with USB-C PD, PlatformIO firmware, Ruby web renderer, and a FreeCAD enclosure. (2 days ago)
-- [albanpetit/homelab](https://github.com/albanpetit/homelab) - DIY 10-inch homelab rack inspired by Jeff Geerling: 20x20 aluminium extrusion frame, laser-cut panels and 3D printed parts. FreeCAD sources with STL, STEP and DXF exports. (2 days ago)
-- [albanpetit/makerstorage](https://github.com/albanpetit/makerstorage) - Open-source inventory manager for makerspaces &amp; fablabs, built for electronic components. Website: makerstorage.io · Hosted app: app.makerstorage.io (2 days ago)
+- [albanpetit/albanpetit.com](https://github.com/albanpetit/albanpetit.com) - Here is the repository for my personal website where I share my projects on various topics, including electronics, web development, and a lot of things related to the Maker world,  some tutorials, experiences, and information are also available. (3 days ago)
+- [albanpetit/paperflux](https://github.com/albanpetit/paperflux) - Open-hardware desk printer that prints your weekly GitHub stats on a thermal ticket: custom ESP32-C3 board with USB-C PD, PlatformIO firmware, Ruby web renderer, and a FreeCAD enclosure. (3 days ago)
+- [albanpetit/homelab](https://github.com/albanpetit/homelab) - DIY 10-inch homelab rack inspired by Jeff Geerling: 20x20 aluminium extrusion frame, laser-cut panels and 3D printed parts. FreeCAD sources with STL, STEP and DXF exports. (3 days ago)
+- [albanpetit/makerstorage](https://github.com/albanpetit/makerstorage) - Open-source inventory manager for makerspaces &amp; fablabs, built for electronic components. Website: makerstorage.io · Hosted app: app.makerstorage.io (3 days ago)
 - [Makerspace-Amiens/maquette-cycle-preingenieur](https://github.com/Makerspace-Amiens/maquette-cycle-preingenieur) -  (1 week ago)
 
 
@@ -31,17 +31,17 @@ I maintain a personal blog on which  I share my projects on various topics, incl
 
 ## 🔭 Latest releases I've contributed to
 
-- [albanpetit/makerstorage](https://github.com/albanpetit/makerstorage) ([v0.16.2](https://github.com/albanpetit/makerstorage/releases/tag/v0.16.2), 2 days ago) - Open-source inventory manager for makerspaces &amp; fablabs, built for electronic components. Website: makerstorage.io · Hosted app: app.makerstorage.io
+- [albanpetit/makerstorage](https://github.com/albanpetit/makerstorage) ([v0.16.2](https://github.com/albanpetit/makerstorage/releases/tag/v0.16.2), 3 days ago) - Open-source inventory manager for makerspaces &amp; fablabs, built for electronic components. Website: makerstorage.io · Hosted app: app.makerstorage.io
 
 
 
 ## 🔨 My recent Pull Requests
 
-- [content(self-hosted-second-brain): add post on my self-hosted notes](https://github.com/albanpetit/albanpetit.com/pull/40) on [albanpetit/albanpetit.com](https://github.com/albanpetit/albanpetit.com) (2 days ago)
-- [chore(k8s): update makerstorage to v0.16.2](https://github.com/albanpetit/homelab/pull/3) on [albanpetit/homelab](https://github.com/albanpetit/homelab) (2 days ago)
-- [feat(k8s): isolate public apps and reduce container privileges](https://github.com/albanpetit/homelab/pull/2) on [albanpetit/homelab](https://github.com/albanpetit/homelab) (2 days ago)
-- [chore: remove kamal](https://github.com/albanpetit/makerstorage/pull/244) on [albanpetit/makerstorage](https://github.com/albanpetit/makerstorage) (2 days ago)
-- [chore(web): remove kamal and document the pinned deployment](https://github.com/albanpetit/paperflux/pull/5) on [albanpetit/paperflux](https://github.com/albanpetit/paperflux) (2 days ago)
+- [content(self-hosted-second-brain): add post on my self-hosted notes](https://github.com/albanpetit/albanpetit.com/pull/40) on [albanpetit/albanpetit.com](https://github.com/albanpetit/albanpetit.com) (3 days ago)
+- [chore(k8s): update makerstorage to v0.16.2](https://github.com/albanpetit/homelab/pull/3) on [albanpetit/homelab](https://github.com/albanpetit/homelab) (3 days ago)
+- [feat(k8s): isolate public apps and reduce container privileges](https://github.com/albanpetit/homelab/pull/2) on [albanpetit/homelab](https://github.com/albanpetit/homelab) (3 days ago)
+- [chore: remove kamal](https://github.com/albanpetit/makerstorage/pull/244) on [albanpetit/makerstorage](https://github.com/albanpetit/makerstorage) (3 days ago)
+- [chore(web): remove kamal and document the pinned deployment](https://github.com/albanpetit/paperflux/pull/5) on [albanpetit/paperflux](https://github.com/albanpetit/paperflux) (3 days ago)
 
 
 
